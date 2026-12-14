@@ -31,13 +31,13 @@ def outbox(desk: DeskStore) -> list[Path]:
 
 
 def test_agent_is_a_deep_agent_graph(desk: DeskStore) -> None:
+    from quietdesk.scripted import ScriptedChatModel
     from quietdesk.tools import DeskTools
 
-    agent = build_agent(__import__("quietdesk.scripted", fromlist=["ScriptedChatModel"]).ScriptedChatModel(),
-                        desk.persona(), DeskTools(desk))
-    assert agent.get_graph().nodes  # compiled LangGraph, not a mock
+    agent = build_agent(ScriptedChatModel(), desk.persona(), DeskTools(desk))
     names = set(agent.get_graph().nodes)
     assert "model" in names or any("model" in name for name in names)
+    assert any("tools" in name for name in names)
 
 
 def test_action_without_side_effect_runs_clean(desk: DeskStore) -> None:
