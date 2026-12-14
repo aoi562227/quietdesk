@@ -13,6 +13,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "playwright>=1.40"]
+models = ["langchain-openai>=0.3"]
 
 [project.scripts]
 quietdesk = "quietdesk.cli:main"

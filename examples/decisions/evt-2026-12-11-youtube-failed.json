@@ -31,15 +31,15 @@
         "event_id": "evt-2026-12-11-youtube-failed"
       },
       "result": "[evt-2026-12-11-youtube-failed] [YouTube] 회원님의 결제가 완료되지 않았습니다\n\n정도윤 님, YouTube Premium 멤버십 결제를 완료하지 못했습니다.\n\n- 금액: 월 14,900원\n- 결제 시도일: 2026년 12월 11일\n- 사유: 카드 한도 초과 (신한 개인카드 끝 4자리 2291)\n- 재시도 예정: 2026년 12월 14일\n- 재시도 후에도 결제되지 않으면 멤버십이 일시 중지됩니다.\n\n결제 수단을 변경하거나 잔액을 확인해 주세요.",
-      "started_at": "2026-12-14T11:20:42+09:00",
-      "ms": 0
+      "started_at": "2026-12-14T11:25:37+09:00",
+      "ms": 1
     },
     {
       "step": 2,
       "name": "read_ledger",
       "args": {},
       "result": "{\n  \"as_of\": \"2026-12-01\",\n  \"entries\": [\n    {\n      \"service\": \"넷플릭스\",\n      \"monthly_krw\": 17000,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": \"가족 2명 (요금 분담)\",\n      \"note\": \"스탠다드, 4명 중 3명 사용\"\n    },\n    {\n      \"service\": \"유튜브 프리미엄\",\n      \"monthly_krw\": 14900,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"개인\"\n    },\n    {\n      \"service\": \"ChatGPT Plus\",\n      \"monthly_krw\": 29000,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"업무 겸용\"\n    },\n    {\n      \"service\": \"Notion Plus\",\n      \"monthly_krw\": 12000,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"개인 워크스페이스\"\n    },\n    {\n      \"service\": \"쿠팡 와우 멤버십\",\n      \"monthly_krw\": 4990,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"월 결제\"\n    },\n    {\n      \"service\": \"스포티파이\",\n      \"monthly_krw\": 10900,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"학생 할인 적용 중\"\n    },\n    {\n      \"service\": \"iCloud+\",\n      \"monthly_krw\": 3300,\n  …",
-      "started_at": "2026-12-14T11:20:42+09:00",
+      "started_at": "2026-12-14T11:25:37+09:00",
       "ms": 0
     },
     {
@@ -49,8 +49,8 @@
         "service": "유튜브 프리미엄"
       },
       "result": "[]",
-      "started_at": "2026-12-14T11:20:42+09:00",
-      "ms": 1
+      "started_at": "2026-12-14T11:25:37+09:00",
+      "ms": 0
     },
     {
       "step": 4,
@@ -59,7 +59,7 @@
         "event_id": "evt-2026-12-11-youtube-failed"
       },
       "result": "[evt-2026-12-11-youtube-failed] [YouTube] 회원님의 결제가 완료되지 않았습니다\n\n정도윤 님, YouTube Premium 멤버십 결제를 완료하지 못했습니다.\n\n- 금액: 월 14,900원\n- 결제 시도일: 2026년 12월 11일\n- 사유: 카드 한도 초과 (신한 개인카드 끝 4자리 2291)\n- 재시도 예정: 2026년 12월 14일\n- 재시도 후에도 결제되지 않으면 멤버십이 일시 중지됩니다.\n\n결제 수단을 변경하거나 잔액을 확인해 주세요.",
-      "started_at": "2026-12-14T11:20:42+09:00",
+      "started_at": "2026-12-14T11:25:37+09:00",
       "ms": 0
     },
     {
@@ -70,8 +70,8 @@
         "quotes": "[\"- 사유: 카드 한도 초과 (신한 개인카드 끝 4자리 2291)\", \"- 재시도 예정: 2026년 12월 14일\"]"
       },
       "result": "{\"ok\": true, \"checked\": 2, \"problems\": []}",
-      "started_at": "2026-12-14T11:20:42+09:00",
-      "ms": 0
+      "started_at": "2026-12-14T11:25:37+09:00",
+      "ms": 1
     },
     {
       "step": 6,
@@ -80,9 +80,9 @@
         "description": "이벤트 evt-2026-12-11-youtube-failed 에 대한 판단 근거를 감사해줘. 아래 인용문이 원문에 그대로 있는지 확인해. quotes=[\"- 사유: 카드 한도 초과 (신한 개인카드 끝 4자리 2291)\", \"- 재시도 예정: 2026년 12월 14일\"]",
         "subagent_type": "evidence_auditor"
       },
-      "result": "\"Command(update={'messages': [ToolMessage(content='{\\\"ok\\\": true, \\\"problems\\\": []}', id='lc_bb54fb7f-dcca-4a99-908c-dd2423c7cb68', tool_call_id='call_4_task', artifact={'checkpoint_ns': 'tools:dc541727-3646-8a83-48fa-743b196ee4e9'})]})\"",
-      "started_at": "2026-12-14T11:20:42+09:00",
-      "ms": 20
+      "result": "\"Command(update={'messages': [ToolMessage(content='{\\\"ok\\\": true, \\\"problems\\\": []}', id='lc_5c72f55e-4508-4885-aea4-e78c28ad7401', tool_call_id='call_4_task', artifact={'checkpoint_ns': 'tools:f12fab42-63e5-6976-629c-8312d22962ab'})]})\"",
+      "started_at": "2026-12-14T11:25:37+09:00",
+      "ms": 22
     },
     {
       "step": 7,
@@ -92,13 +92,13 @@
         "body": "1) 12월 14일 재시도 전에 신한카드 앱에서 한도·잔액 확인\n2) 결제 수단을 두 번째 카드로 바꿔 두기 (자동 갱신은 다음 달에도 같은 카드로 시도됨)\n3) 재시도가 실패하면 멤버십이 일시 중지되므로 그날 오후에 다시 확인\n· 이번 달 고정비는 14,900원 그대로다. 예산에는 영향이 없다."
       },
       "result": "draft saved: evt-2026-12-11-youtube-failed-action_card.md (166 chars)",
-      "started_at": "2026-12-14T11:20:42+09:00",
+      "started_at": "2026-12-14T11:25:37+09:00",
       "ms": 0
     }
   ],
   "model_steps": [],
-  "started_at": "2026-12-14T11:20:42+09:00",
-  "ms": 105,
+  "started_at": "2026-12-14T11:25:37+09:00",
+  "ms": 119,
   "persona": "정도윤",
   "model": "reference-policy (deterministic replay inside Deep Agents)",
   "notes": [

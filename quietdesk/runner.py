@@ -160,10 +160,16 @@ def run_event(
         )
         model_label = "reference-policy (deterministic replay inside Deep Agents)"
     else:
-        from langchain.chat_models import init_chat_model
+        try:
+            from langchain.chat_models import init_chat_model
 
-        model = init_chat_model(model_name)
-        auditor_model = init_chat_model(model_name)
+            model = init_chat_model(model_name)
+            auditor_model = init_chat_model(model_name)
+        except ImportError as error:
+            raise RuntimeError(
+                f"모델 공급자 패키지가 없습니다: {error}\n"
+                "해당 공급자 패키지를 설치하세요. 예: pip install langchain-openai"
+            ) from error
         model_label = model_name
 
     tools = DeskTools(store)

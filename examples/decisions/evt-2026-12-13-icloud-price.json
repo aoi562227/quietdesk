@@ -26,7 +26,7 @@
         "event_id": "evt-2026-12-13-icloud-price"
       },
       "result": "[evt-2026-12-13-icloud-price] [Apple] iCloud+ 요금 안내 (월 9,900원으로 인상)\n\n고객님의 iCloud+ 요금제가 변경됩니다.\n\n- 현재 저장 공간: 200GB\n- 현재 요금: 월 3,300원\n- 변경 후 요금: 월 3,900원 (부가세 포함)\n- 차액: 월 600원\n- 적용일: 2027년 1월 1일\n\n제목의 금액은 2TB 요금제 기준이며, 고객님께 적용되는 금액은 본문과 같습니다.\n\nApple 지원",
-      "started_at": "2026-12-14T11:20:43+09:00",
+      "started_at": "2026-12-14T11:25:37+09:00",
       "ms": 0
     },
     {
@@ -34,7 +34,7 @@
       "name": "read_ledger",
       "args": {},
       "result": "{\n  \"as_of\": \"2026-12-01\",\n  \"entries\": [\n    {\n      \"service\": \"넷플릭스\",\n      \"monthly_krw\": 17000,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": \"가족 2명 (요금 분담)\",\n      \"note\": \"스탠다드, 4명 중 3명 사용\"\n    },\n    {\n      \"service\": \"유튜브 프리미엄\",\n      \"monthly_krw\": 14900,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"개인\"\n    },\n    {\n      \"service\": \"ChatGPT Plus\",\n      \"monthly_krw\": 29000,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"업무 겸용\"\n    },\n    {\n      \"service\": \"Notion Plus\",\n      \"monthly_krw\": 12000,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"개인 워크스페이스\"\n    },\n    {\n      \"service\": \"쿠팡 와우 멤버십\",\n      \"monthly_krw\": 4990,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"월 결제\"\n    },\n    {\n      \"service\": \"스포티파이\",\n      \"monthly_krw\": 10900,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"학생 할인 적용 중\"\n    },\n    {\n      \"service\": \"iCloud+\",\n      \"monthly_krw\": 3300,\n  …",
-      "started_at": "2026-12-14T11:20:43+09:00",
+      "started_at": "2026-12-14T11:25:37+09:00",
       "ms": 0
     },
     {
@@ -44,7 +44,7 @@
         "service": "iCloud+"
       },
       "result": "[]",
-      "started_at": "2026-12-14T11:20:43+09:00",
+      "started_at": "2026-12-14T11:25:37+09:00",
       "ms": 1
     },
     {
@@ -55,7 +55,7 @@
         "new_monthly_krw": "3900"
       },
       "result": "{\n  \"service\": \"iCloud+\",\n  \"found_in_ledger\": true,\n  \"current_monthly_krw\": 3300,\n  \"new_monthly_krw\": 3900,\n  \"delta_monthly_krw\": 600,\n  \"delta_annual_krw\": 7200,\n  \"shared_with\": null,\n  \"ledger_monthly_total_krw\": 92090,\n  \"budget_after_krw\": 92690\n}",
-      "started_at": "2026-12-14T11:20:43+09:00",
+      "started_at": "2026-12-14T11:25:37+09:00",
       "ms": 0
     },
     {
@@ -65,7 +65,7 @@
         "event_id": "evt-2026-12-13-icloud-price"
       },
       "result": "[evt-2026-12-13-icloud-price] [Apple] iCloud+ 요금 안내 (월 9,900원으로 인상)\n\n고객님의 iCloud+ 요금제가 변경됩니다.\n\n- 현재 저장 공간: 200GB\n- 현재 요금: 월 3,300원\n- 변경 후 요금: 월 3,900원 (부가세 포함)\n- 차액: 월 600원\n- 적용일: 2027년 1월 1일\n\n제목의 금액은 2TB 요금제 기준이며, 고객님께 적용되는 금액은 본문과 같습니다.\n\nApple 지원",
-      "started_at": "2026-12-14T11:20:43+09:00",
+      "started_at": "2026-12-14T11:25:37+09:00",
       "ms": 0
     },
     {
@@ -76,8 +76,8 @@
         "quotes": "[\"제목의 금액은 2TB 요금제 기준이며, 고객님께 적용되는 금액은 본문과 같습니다.\", \"- 변경 후 요금: 월 3,900원 (부가세 포함)\"]"
       },
       "result": "{\"ok\": true, \"checked\": 2, \"problems\": []}",
-      "started_at": "2026-12-14T11:20:43+09:00",
-      "ms": 1
+      "started_at": "2026-12-14T11:25:37+09:00",
+      "ms": 0
     },
     {
       "step": 7,
@@ -86,14 +86,14 @@
         "description": "이벤트 evt-2026-12-13-icloud-price 에 대한 판단 근거를 감사해줘. 아래 인용문이 원문에 그대로 있는지 확인해. quotes=[\"제목의 금액은 2TB 요금제 기준이며, 고객님께 적용되는 금액은 본문과 같습니다.\", \"- 변경 후 요금: 월 3,900원 (부가세 포함)\"]",
         "subagent_type": "evidence_auditor"
       },
-      "result": "\"Command(update={'messages': [ToolMessage(content='{\\\"ok\\\": true, \\\"problems\\\": []}', id='lc_43f222cd-950b-4c37-ae05-71b2481446f8', tool_call_id='call_5_task', artifact={'checkpoint_ns': 'tools:a5585750-36f6-4172-0115-f8a36bb5d03a'})]})\"",
-      "started_at": "2026-12-14T11:20:43+09:00",
-      "ms": 28
+      "result": "\"Command(update={'messages': [ToolMessage(content='{\\\"ok\\\": true, \\\"problems\\\": []}', id='lc_07ebfaf0-1157-40e0-b072-fc42643955b2', tool_call_id='call_5_task', artifact={'checkpoint_ns': 'tools:fa0f8a32-4a80-d0ef-4552-5517f6323a47'})]})\"",
+      "started_at": "2026-12-14T11:25:37+09:00",
+      "ms": 26
     }
   ],
   "model_steps": [],
-  "started_at": "2026-12-14T11:20:42+09:00",
-  "ms": 132,
+  "started_at": "2026-12-14T11:25:37+09:00",
+  "ms": 106,
   "persona": "정도윤",
   "model": "reference-policy (deterministic replay inside Deep Agents)",
   "notes": [

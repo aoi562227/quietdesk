@@ -56,6 +56,7 @@ inbox/*.md ──▶ Deep Agents (quiet_desk)
 ```bash
 python -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
+pip install langchain-openai    # 실시간 모델을 쓸 때만 (또는 langchain-anthropic / langchain-google-genai)
 
 python scripts/run_demo.py          # 10건 판단 기록 생성 (examples/decisions, runs/records.json)
 python -m quietdesk.cli render      # site/index.html 콘솔 생성

@@ -326,12 +326,18 @@ def _decide(
                 [quote(event, line_containing(event.body, "변경")).model_dump()],
             )
 
+        reason = (
+            f"{service} 월 요금이 {old:,}원에서 {new:,}원으로 오른다. 연 {annual:,}원 부담이 늘어 "
+            f"알림 기준 {persona.notify_annual_impact_krw:,}원을 넘는다."
+            if persona.notify_annual_impact_krw > 0
+            else (
+                f"{service} 월 요금이 {old:,}원에서 {new:,}원으로 오른다. 연 {annual:,}원 부담이 늘고, "
+                "이 사람은 모든 변동을 알림받기로 했다."
+            )
+        )
         return {
             "decision": "act",
-            "reason": (
-                f"{service} 월 요금이 {old:,}원에서 {new:,}원으로 오른다. 연 {annual:,}원 부담이 늘어 "
-                f"알림 기준 {persona.notify_annual_impact_krw:,}원을 넘는다."
-            ),
+            "reason": reason,
             "service": service,
             "annual_impact_krw": annual,
             "citations": [

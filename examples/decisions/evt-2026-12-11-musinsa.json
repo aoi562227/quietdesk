@@ -22,7 +22,7 @@
         "event_id": "evt-2026-12-11-musinsa"
       },
       "result": "[evt-2026-12-11-musinsa] [카드승인] 12/11 21:28 무신사 38,000원 승인\n\n[신한카드] 승인 안내\n- 일시: 2026.12.11 21:28\n- 가맹점: 무신사 (MUSINSA)\n- 금액: 38,000원 (일시불)\n- 승인번호: 81220017",
-      "started_at": "2026-12-14T11:20:42+09:00",
+      "started_at": "2026-12-14T11:25:37+09:00",
       "ms": 0
     },
     {
@@ -30,7 +30,7 @@
       "name": "read_ledger",
       "args": {},
       "result": "{\n  \"as_of\": \"2026-12-01\",\n  \"entries\": [\n    {\n      \"service\": \"넷플릭스\",\n      \"monthly_krw\": 17000,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": \"가족 2명 (요금 분담)\",\n      \"note\": \"스탠다드, 4명 중 3명 사용\"\n    },\n    {\n      \"service\": \"유튜브 프리미엄\",\n      \"monthly_krw\": 14900,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"개인\"\n    },\n    {\n      \"service\": \"ChatGPT Plus\",\n      \"monthly_krw\": 29000,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"업무 겸용\"\n    },\n    {\n      \"service\": \"Notion Plus\",\n      \"monthly_krw\": 12000,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"개인 워크스페이스\"\n    },\n    {\n      \"service\": \"쿠팡 와우 멤버십\",\n      \"monthly_krw\": 4990,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"월 결제\"\n    },\n    {\n      \"service\": \"스포티파이\",\n      \"monthly_krw\": 10900,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"학생 할인 적용 중\"\n    },\n    {\n      \"service\": \"iCloud+\",\n      \"monthly_krw\": 3300,\n  …",
-      "started_at": "2026-12-14T11:20:42+09:00",
+      "started_at": "2026-12-14T11:25:37+09:00",
       "ms": 0
     },
     {
@@ -39,8 +39,8 @@
       "args": {
         "service": ""
       },
-      "result": "[{\"event_id\": \"evt-2026-12-08-netflix\", \"service\": \"넷플릭스\", \"kind\": \"act\", \"reason\": \"넷플릭스 월 요금이 17,000원에서 20,500원으로 오른다. 연 42,000원 부담이 늘어 알림 기준 12,000원을 넘는다.\", \"at\": \"2026-12-14T11:20:42+09:00\"}, {\"event_id\": \"evt-2026-12-09-coupang-wow\", \"service\": \"쿠팡 와우 멤버십\", \"kind\": \"cancelled\", \"reason\": \"쿠팡 와우 멤버십 월 요금이 4,990원에서 7,890원으로 오른다. 연 34,800원 부담이 늘어 알림 기준 12,000원을 넘는다.\", \"at\": \"2026-12-14T11:20:42+09:00\"}, {\"event_id\": \"evt-2026-12-10-notion-duplicate\", \"service\": \"Notion Plus\", \"kind\": \"act\", \"reason\": \"Notion Plus 원장 금액 12,000원이 이번 안내에 두 번 찍혔다. 이미 결제한 달에 같은 금액이 다시 승인된 중복 청구로 보여 환불 요청을 준비한다.\", \"at\": \"2026-12-14T11:20:42+09:00\"}, {\"event_id\": \"evt-2026-12-11-youtube-failed\", \"service\": \"유튜브 프리미엄\", \"kind\": \"act\", \"reason\": \"결제 실패는 금액과 무관하게 그날 알린다. 재시도 전에 결제 수단을 정리해야 한다.\", \"at\": \"2026-12-14T11:20:42+09:00\"}]",
-      "started_at": "2026-12-14T11:20:42+09:00",
+      "result": "[{\"event_id\": \"evt-2026-12-08-netflix\", \"service\": \"넷플릭스\", \"kind\": \"act\", \"reason\": \"넷플릭스 월 요금이 17,000원에서 20,500원으로 오른다. 연 42,000원 부담이 늘어 알림 기준 12,000원을 넘는다.\", \"at\": \"2026-12-14T11:25:36+09:00\"}, {\"event_id\": \"evt-2026-12-09-coupang-wow\", \"service\": \"쿠팡 와우 멤버십\", \"kind\": \"cancelled\", \"reason\": \"쿠팡 와우 멤버십 월 요금이 4,990원에서 7,890원으로 오른다. 연 34,800원 부담이 늘어 알림 기준 12,000원을 넘는다.\", \"at\": \"2026-12-14T11:25:36+09:00\"}, {\"event_id\": \"evt-2026-12-10-notion-duplicate\", \"service\": \"Notion Plus\", \"kind\": \"act\", \"reason\": \"Notion Plus 원장 금액 12,000원이 이번 안내에 두 번 찍혔다. 이미 결제한 달에 같은 금액이 다시 승인된 중복 청구로 보여 환불 요청을 준비한다.\", \"at\": \"2026-12-14T11:25:37+09:00\"}, {\"event_id\": \"evt-2026-12-11-youtube-failed\", \"service\": \"유튜브 프리미엄\", \"kind\": \"act\", \"reason\": \"결제 실패는 금액과 무관하게 그날 알린다. 재시도 전에 결제 수단을 정리해야 한다.\", \"at\": \"2026-12-14T11:25:37+09:00\"}]",
+      "started_at": "2026-12-14T11:25:37+09:00",
       "ms": 1
     },
     {
@@ -50,7 +50,7 @@
         "event_id": "evt-2026-12-11-musinsa"
       },
       "result": "[evt-2026-12-11-musinsa] [카드승인] 12/11 21:28 무신사 38,000원 승인\n\n[신한카드] 승인 안내\n- 일시: 2026.12.11 21:28\n- 가맹점: 무신사 (MUSINSA)\n- 금액: 38,000원 (일시불)\n- 승인번호: 81220017",
-      "started_at": "2026-12-14T11:20:42+09:00",
+      "started_at": "2026-12-14T11:25:37+09:00",
       "ms": 0
     },
     {
@@ -61,8 +61,8 @@
         "quotes": "[\"- 가맹점: 무신사 (MUSINSA)\"]"
       },
       "result": "{\"ok\": true, \"checked\": 1, \"problems\": []}",
-      "started_at": "2026-12-14T11:20:42+09:00",
-      "ms": 2
+      "started_at": "2026-12-14T11:25:37+09:00",
+      "ms": 0
     },
     {
       "step": 6,
@@ -71,14 +71,14 @@
         "description": "이벤트 evt-2026-12-11-musinsa 에 대한 판단 근거를 감사해줘. 아래 인용문이 원문에 그대로 있는지 확인해. quotes=[\"- 가맹점: 무신사 (MUSINSA)\"]",
         "subagent_type": "evidence_auditor"
       },
-      "result": "\"Command(update={'messages': [ToolMessage(content='{\\\"ok\\\": true, \\\"problems\\\": []}', id='lc_e85b8eb6-2267-495c-b449-bed4044ce905', tool_call_id='call_4_task', artifact={'checkpoint_ns': 'tools:3922814e-02e4-7062-450c-ec037bb54a0b'})]})\"",
-      "started_at": "2026-12-14T11:20:42+09:00",
-      "ms": 24
+      "result": "\"Command(update={'messages': [ToolMessage(content='{\\\"ok\\\": true, \\\"problems\\\": []}', id='lc_1c8fea53-5207-47eb-8279-99f297e6d044', tool_call_id='call_4_task', artifact={'checkpoint_ns': 'tools:21e8ba84-660d-2ddd-1f45-dd5d1e88db96'})]})\"",
+      "started_at": "2026-12-14T11:25:37+09:00",
+      "ms": 21
     }
   ],
   "model_steps": [],
-  "started_at": "2026-12-14T11:20:42+09:00",
-  "ms": 103,
+  "started_at": "2026-12-14T11:25:37+09:00",
+  "ms": 99,
   "persona": "정도윤",
   "model": "reference-policy (deterministic replay inside Deep Agents)",
   "notes": [
