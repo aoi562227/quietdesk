@@ -1,0 +1,29 @@
+[project]
+name = "quietdesk"
+version = "0.1.0"
+description = "Quiet Desk — a personal desk agent that speaks only when a subscribed charge really changed"
+requires-python = ">=3.11"
+dependencies = [
+    "deepagents>=0.7.49",
+    "langchain>=1.6.0",
+    "langchain-core>=1.9.0",
+    "langgraph>=1.3.0",
+    "pydantic>=2.6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "playwright>=1.40"]
+
+[project.scripts]
+quietdesk = "quietdesk.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["quietdesk"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

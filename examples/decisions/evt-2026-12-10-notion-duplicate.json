@@ -1,0 +1,137 @@
+{
+  "event_id": "evt-2026-12-10-notion-duplicate",
+  "event_subject": "[카드승인] 12/10 11:03 노션(Notion Labs) 12,000원 승인",
+  "received_at": "2026-12-10T11:05",
+  "kind": "act",
+  "reason": "Notion Plus 원장 금액 12,000원이 이번 안내에 두 번 찍혔다. 이미 결제한 달에 같은 금액이 다시 승인된 중복 청구로 보여 환불 요청을 준비한다.",
+  "service": "Notion Plus",
+  "annual_impact_krw": 12000,
+  "citations": [
+    {
+      "source": "inbox/2026-12-10-notion-duplicate.md",
+      "quote": "- 2026.12.03 10:59 NOTION LABS INC. 12,000원 승인"
+    },
+    {
+      "source": "inbox/2026-12-10-notion-duplicate.md",
+      "quote": "- 2026.12.10 11:03 NOTION LABS INC. 12,000원 승인"
+    }
+  ],
+  "artifact": {
+    "kind": "draft_email",
+    "title": "[Notion] 12월 카드 청구 중복 건 환불 요청",
+    "body": "안녕하세요,\n\n정도윤입니다. 2026년 12월 카드 내역에서 Notion Plus 요금이 아래와 같이 두 번 청구된 것을 확인했습니다.\n\n- 2026.12.03 12,000원 승인\n- 2026.12.10 12,000원 승인\n\n같은 워크스페이스에 대한 중복 청구로 보입니다. 12월 10일 승인 건을 취소(환불)해 주시고, 필요한 정보가 있으면 알려 주세요.\n\n감사합니다.\n정도윤",
+    "destination": "support@notion.so"
+  },
+  "approval": {
+    "status": "approved",
+    "gated": [
+      {
+        "tool": "send_mail",
+        "to": "support@notion.so",
+        "subject": "[Notion] 12월 카드 청구 중복 건 환불 요청"
+      }
+    ],
+    "allowed": [
+      "approve",
+      "edit",
+      "reject"
+    ],
+    "decided_at": "2026-12-14T11:20:42+09:00",
+    "outbox": "20261214T112042-Notion-12월-카드-청구-중복-건-환불-요청.md"
+  },
+  "tool_calls": [
+    {
+      "step": 1,
+      "name": "read_event",
+      "args": {
+        "event_id": "evt-2026-12-10-notion-duplicate"
+      },
+      "result": "[evt-2026-12-10-notion-duplicate] [카드승인] 12/10 11:03 노션(Notion Labs) 12,000원 승인\n\n[신한카드] 승인 안내\n- 일시: 2026.  12.10  11:03\n- 가맹점: NOTION LABS INC.\n- 금액: 12,000원 (일시불)\n- 카드: 신한 개인카드 (끝 4자리 2291)\n- 승인번호: 73350184\n\n최근 30일 승인 내역\n- 2026.12.03 10:59 NOTION LABS INC. 12,000원 승인\n- 2026.12.10 11:03 NOTION LABS INC. 12,000원 승인",
+      "started_at": "2026-12-14T11:20:42+09:00",
+      "ms": 0
+    },
+    {
+      "step": 2,
+      "name": "read_ledger",
+      "args": {},
+      "result": "{\n  \"as_of\": \"2026-12-01\",\n  \"entries\": [\n    {\n      \"service\": \"넷플릭스\",\n      \"monthly_krw\": 17000,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": \"가족 2명 (요금 분담)\",\n      \"note\": \"스탠다드, 4명 중 3명 사용\"\n    },\n    {\n      \"service\": \"유튜브 프리미엄\",\n      \"monthly_krw\": 14900,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"개인\"\n    },\n    {\n      \"service\": \"ChatGPT Plus\",\n      \"monthly_krw\": 29000,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"업무 겸용\"\n    },\n    {\n      \"service\": \"Notion Plus\",\n      \"monthly_krw\": 12000,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"개인 워크스페이스\"\n    },\n    {\n      \"service\": \"쿠팡 와우 멤버십\",\n      \"monthly_krw\": 4990,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"월 결제\"\n    },\n    {\n      \"service\": \"스포티파이\",\n      \"monthly_krw\": 10900,\n      \"cycle\": \"monthly\",\n      \"payment_method\": \"개인 카드\",\n      \"shared_with\": null,\n      \"note\": \"학생 할인 적용 중\"\n    },\n    {\n      \"service\": \"iCloud+\",\n      \"monthly_krw\": 3300,\n  …",
+      "started_at": "2026-12-14T11:20:42+09:00",
+      "ms": 0
+    },
+    {
+      "step": 3,
+      "name": "read_decision_log",
+      "args": {
+        "service": "Notion Plus"
+      },
+      "result": "[]",
+      "started_at": "2026-12-14T11:20:42+09:00",
+      "ms": 0
+    },
+    {
+      "step": 4,
+      "name": "read_event",
+      "args": {
+        "event_id": "evt-2026-12-10-notion-duplicate"
+      },
+      "result": "[evt-2026-12-10-notion-duplicate] [카드승인] 12/10 11:03 노션(Notion Labs) 12,000원 승인\n\n[신한카드] 승인 안내\n- 일시: 2026.  12.10  11:03\n- 가맹점: NOTION LABS INC.\n- 금액: 12,000원 (일시불)\n- 카드: 신한 개인카드 (끝 4자리 2291)\n- 승인번호: 73350184\n\n최근 30일 승인 내역\n- 2026.12.03 10:59 NOTION LABS INC. 12,000원 승인\n- 2026.12.10 11:03 NOTION LABS INC. 12,000원 승인",
+      "started_at": "2026-12-14T11:20:42+09:00",
+      "ms": 0
+    },
+    {
+      "step": 5,
+      "name": "verify_quotes",
+      "args": {
+        "event_id": "evt-2026-12-10-notion-duplicate",
+        "quotes": "[\"- 2026.12.03 10:59 NOTION LABS INC. 12,000원 승인\", \"- 2026.12.10 11:03 NOTION LABS INC. 12,000원 승인\"]"
+      },
+      "result": "{\"ok\": true, \"checked\": 2, \"problems\": []}",
+      "started_at": "2026-12-14T11:20:42+09:00",
+      "ms": 0
+    },
+    {
+      "step": 6,
+      "name": "task",
+      "args": {
+        "description": "이벤트 evt-2026-12-10-notion-duplicate 에 대한 판단 근거를 감사해줘. 아래 인용문이 원문에 그대로 있는지 확인해. quotes=[\"- 2026.12.03 10:59 NOTION LABS INC. 12,000원 승인\", \"- 2026.12.10 11:03 NOTION LABS INC. 12,000원 승인\"]",
+        "subagent_type": "evidence_auditor"
+      },
+      "result": "\"Command(update={'messages': [ToolMessage(content='{\\\"ok\\\": true, \\\"problems\\\": []}', id='lc_5e884637-e1fd-41c0-b940-875eb5154914', tool_call_id='call_4_task', artifact={'checkpoint_ns': 'tools:4bd44127-3afb-3fee-87b5-26397a30377b'})]})\"",
+      "started_at": "2026-12-14T11:20:42+09:00",
+      "ms": 22
+    },
+    {
+      "step": 7,
+      "name": "save_draft",
+      "args": {
+        "name": "evt-2026-12-10-notion-duplicate-draft_email",
+        "body": "안녕하세요,\n\n정도윤입니다. 2026년 12월 카드 내역에서 Notion Plus 요금이 아래와 같이 두 번 청구된 것을 확인했습니다.\n\n- 2026.12.03 12,000원 승인\n- 2026.12.10 12,000원 승인\n\n같은 워크스페이스에 대한 중복 청구로 보입니다. 12월 10일 승인 건을 취소(환불)해 주시고, 필요한 정보가 있으면 알려 주세요.\n\n감사합니다.\n정도윤"
+      },
+      "result": "draft saved: evt-2026-12-10-notion-duplicate-draft_email.md (211 chars)",
+      "started_at": "2026-12-14T11:20:42+09:00",
+      "ms": 0
+    },
+    {
+      "step": 8,
+      "name": "send_mail",
+      "args": {
+        "to": "support@notion.so",
+        "subject": "[Notion] 12월 카드 청구 중복 건 환불 요청",
+        "body": "안녕하세요,\n\n정도윤입니다. 2026년 12월 카드 내역에서 Notion Plus 요금이 아래와 같이 두 번 청구된 것을 확인했습니다.\n\n- 2026.12.03 12,000원 승인\n- 2026.12.10 12,000원 승인\n\n같은 워크스페이스에 대한 중복 청구로 보입니다. 12월 10일 승인 건을 취소(환불)해 주시고, 필요한 정보가 있으면 알려 주세요.\n\n감사합니다.\n정도윤"
+      },
+      "result": "queued for delivery: 20261214T112042-Notion-12월-카드-청구-중복-건-환불-요청.md",
+      "started_at": "2026-12-14T11:20:42+09:00",
+      "ms": 1
+    }
+  ],
+  "model_steps": [],
+  "started_at": "2026-12-14T11:20:42+09:00",
+  "ms": 113,
+  "persona": "정도윤",
+  "model": "reference-policy (deterministic replay inside Deep Agents)",
+  "notes": [
+    "외부 발송이 승인 대기 상태로 멈췄다.",
+    "사용자가 승인해 발송 어댑터로 넘겼다.",
+    "인용 2건 원문 대조 통과"
+  ]
+}

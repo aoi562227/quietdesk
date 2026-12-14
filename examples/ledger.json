@@ -1,0 +1,12 @@
+{
+  "as_of": "2026-12-01",
+  "entries": [
+    {"service": "넷플릭스", "monthly_krw": 17000, "shared_with": "가족 2명 (요금 분담)", "note": "스탠다드, 4명 중 3명 사용"},
+    {"service": "유튜브 프리미엄", "monthly_krw": 14900, "note": "개인"},
+    {"service": "ChatGPT Plus", "monthly_krw": 29000, "note": "업무 겸용"},
+    {"service": "Notion Plus", "monthly_krw": 12000, "note": "개인 워크스페이스"},
+    {"service": "쿠팡 와우 멤버십", "monthly_krw": 4990, "note": "월 결제"},
+    {"service": "스포티파이", "monthly_krw": 10900, "note": "학생 할인 적용 중"},
+    {"service": "iCloud+", "monthly_krw": 3300, "note": "200GB"}
+  ]
+}
